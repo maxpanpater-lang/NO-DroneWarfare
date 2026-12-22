@@ -1,0 +1,12 @@
+BepInEx/
+*.exe
+*.dll
+*.dwm
+*.zip
+*.obj
+*.glb
+*.log
+*.cfg
+__pycache__/
+Private/
+
